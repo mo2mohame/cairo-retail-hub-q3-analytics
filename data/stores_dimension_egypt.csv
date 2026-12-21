@@ -1,0 +1,26 @@
+StoreID,StoreName,Governorate,Region,StoreSize_sqm
+S1001,City Stars Mega Hub,Cairo,Greater Cairo,3500
+S1002,Maadi Grand Retail,Cairo,Greater Cairo,1200
+S1003,Heliopolis Premium,Cairo,Greater Cairo,850
+S1004,New Cairo Festival Branch,Cairo,Greater Cairo,2400
+S1005,Giza Pyramids Mall,Giza,Greater Cairo,1800
+S1006,Mohandeseen Square,Giza,Greater Cairo,950
+S1007,6th of October Outlet,Giza,Greater Cairo,3200
+S1008,Alexandria Corniche Hub,Alexandria,Alexandria & Delta,2100
+S1009,San Stefano Retail,Alexandria,Alexandria & Delta,1600
+S1010,Smouha City Market,Alexandria,Alexandria & Delta,1100
+S1011,Port Said Harbor Hub,Port Said,Canal Zone,1350
+S1012,Mansoura Delta Square,Dakahlia,Alexandria & Delta,1050
+S1013,Tanta Mall Branch,Gharbia,Alexandria & Delta,980
+S1014,Luxor Tourist Hub,Luxor,Upper Egypt,1400
+S1015,Aswan Nile View,Aswan,Upper Egypt,1250
+S1016,Hurghada Marina Retail,Red Sea,Red Sea & Sinai,1750
+S1017,Sharm El-Sheikh Bay,South Sinai,Red Sea & Sinai,1900
+S1018,Minya Central Square,Minya,Upper Egypt,850
+S1019,Assiut City Hub,Assiut,Upper Egypt,1100
+S1020,Suez Canal Plaza,Suez,Canal Zone,1500
+S1021,Zayed Royal Retail,Giza,Greater Cairo,2050
+S1022,Nasr City Hub,Cairo,Greater Cairo,2800
+S1023,Downtown Cairo Express,Cairo,Greater Cairo,450
+S1024,Borg El Arab Hub,Alexandria,Alexandria & Delta,1150
+S1025,Fayoum Oasis Retail,Fayoum,Upper Egypt,750
