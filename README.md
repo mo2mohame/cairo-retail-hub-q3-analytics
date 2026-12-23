@@ -1,6 +1,6 @@
 # 🛒 Cairo Retail Hub — Q3 2026 Market Performance Dashboard
 
-An end-to-end Business Intelligence solution built in Microsoft Excel (Power Query, Data Model, Power Pivot, and DAX) to replace legacy manual `SUMIF` spreadsheets and deliver dynamic, relational retail analytics for the Egyptian market.
+An end-to-end Business Intelligence solution built in Microsoft Excel (Power Query, Data Model, Power Pivot, and DAX) to replace legacy manual \`SUMIF\` spreadsheets and deliver dynamic, relational retail analytics for the Egyptian market.
 
 ![Dashboard Preview](docs/dashboard_preview.png)
 
@@ -8,13 +8,13 @@ An end-to-end Business Intelligence solution built in Microsoft Excel (Power Que
 
 ## 📊 Project Overview
 
-Layla Mansour (Regional Retail Director) required a scalable reporting infrastructure to analyze Q3 performance across multiple governorates and product categories. This project transitions raw transactional logs and dimension tables into a centralized relational model, providing leadership with actionable insights and interactive filtering capabilities.
+This is a portfolio case study on a simulated Q3 dataset for a fictional regional retail chain. The brief was a scalable reporting setup to analyze Q3 performance across multiple governorates and product categories. This project transitions raw transactional logs and dimension tables into a centralized relational model, providing leadership with actionable insights and interactive filtering capabilities.
 
 ## 🛠️ Technologies & Skills Demonstrated
 
 - **Power Query (ETL):** Data ingestion, cleaning, handling null values in discount fields, and enforcing proper data types.
-- **Excel Data Model (Star Schema):** Establishing one-to-many relational modeling using primary keys (`StoreID`, `ProductIDs`).
-- **Power Pivot & DAX:** Writing calculated columns using the `RELATED()` function (`Total Revenue EGP = Quantity * UnitPrice_EGP`).
+- **Excel Data Model (Star Schema):** Establishing one-to-many relational modeling using primary keys (\`StoreID\`, \`ProductIDs\`).
+- **Power Pivot & DAX:** Writing calculated columns using the \`RELATED()\` function (\`Total Revenue EGP = Quantity * UnitPrice_EGP\`).
 - **Pivot Tables & Charts:** Aggregating data, applying percentage metrics (_% of Grand Total_), and building multi-chart executive dashboards.
 - **Interactive UI/UX:** Implementing synchronized Slicers with Report Connections and formatting charts to corporate design standards.
 
@@ -30,10 +30,10 @@ Layla Mansour (Regional Retail Director) required a scalable reporting infrastru
 
 ## 🗂️ Repository Structure
 
-```text
-├── data/                       # Raw transactional and dimension CSVs
-├── dashboard/                  # Final Excel workbook with Data Model & Pivot tables
-├── docs/                       # Visual assets (Dashboard screenshots)
-├── Executive_Summary.md        # Detailed analytical report for leadership
-└── README.md                   # Project documentation
-```
+\`\`\`text
+├── data/ # Raw transactional and dimension CSVs
+├── dashboard/ # Final Excel workbook with Data Model & Pivot tables
+├── docs/ # Visual assets (Dashboard screenshots)
+├── Executive_Summary.md # Detailed analytical report for leadership
+└── README.md # Project documentation
+\`\`\`
