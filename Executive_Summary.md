@@ -7,7 +7,7 @@ Overview
 
 The task was to modernize a fictional Cairo retail chain’s reporting infrastructure. I transitioned the Q3 transactional and dimension data into a fully relational Excel Data Model utilizing Power Query and Power Pivot.
 
-By eliminating legacy SUMIF formulas in favor of relational star-schema modeling and calculated DAX fields (\`Total Revenue EGP\`), the new workbook is scalable, automated, and fully interactive via synced Slicers.
+By eliminating legacy SUMIF formulas in favor of relational star-schema modeling and calculated DAX fields (`Total Revenue EGP`), the new workbook is scalable, automated, and fully interactive via synced Slicers.
 
 Below are the primary temporal and categorical insights uncovered from the Q3 data, followed by our design rationale for the dashboard layout.
 
@@ -42,8 +42,8 @@ To ensure the dashboard tells an intuitive story rather than simply displaying r
 
 ### **Deliverables Checklist**
 
-- [x] \`Q3_Egypt_Market_Dashboard.xlsx\` (Data Model, Pivot Tables, and Formatted Dashboard)
-- [x] \`Executive_Summary.md\` (Insights & Justifications)
+- [x] `Q3_Egypt_Market_Dashboard.xlsx` (Data Model, Pivot Tables, and Formatted Dashboard)
+- [x] `Executive_Summary.md` (Insights & Justifications)
 
 Please let me know if you would like to adjust any regional drill-downs or add specific targets ahead of the executive review on Thursday.
 
